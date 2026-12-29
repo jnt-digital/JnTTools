@@ -38,7 +38,7 @@ The extension for VS Code and Cursor also colors the log and folds its blocks.
 
 ## Business logic and metadata
 
-**Opcenter Metadata Tool** is in preparation. It helps you read, write and check CLFs, the business logic of Opcenter Execution. It finds errors while you type, opens the method or query that a CLF calls, and shows what a change touches.
+**Opcenter Metadata Tool** is in preparation. It helps you read, write and check CLFs, the business logic of Opcenter Execution. It finds wrong syntax and unknown names while you type, opens the method or query that a CLF calls, and shows which CLFs and queries a change touches. To check names, it needs your Designer database or an export of it.
 
 ## Download
 
