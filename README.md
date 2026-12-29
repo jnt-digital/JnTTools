@@ -56,7 +56,7 @@ You can use each released tool free of charge for 60 days. After that it needs a
 
 To get one, write to [jan.tichy@jnt-digital.net](mailto:jan.tichy@jnt-digital.net). The terms of the released tools are in the [license overview](https://github.com/jnt-digital/JnTTools/blob/main/LICENSE.md).
 
-The Transaction Log Highlighter is not under these terms. It is free under the GNU General Public License, version 3, and needs no license file.
+The Transaction Log Highlighter is not under these terms. It is free under the GNU General Public License, version 3 or any later version, and needs no license file.
 
 ## Questions and problems
 
