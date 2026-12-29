@@ -1,7 +1,7 @@
 # JnTTools
 
 <p>
-  <img src="assets/banner.png" alt="JnT Digital. Tools for Opcenter Execution, for Notepad++, VS Code and Cursor." width="100%">
+  <img src="assets/banner.png" alt="JnT Digital. Tools for Opcenter Execution, for Notepad++, VS Code and Grok Build (formerly Cursor)." width="100%">
 </p>
 
 The tools of JnT Digital for people who work with Opcenter Execution, formerly Camstar. They run in the editor that you already use.
@@ -9,9 +9,9 @@ The tools of JnT Digital for people who work with Opcenter Execution, formerly C
 | Tool | Helps with | Works in |
 |---|---|---|
 | [**Camstar Treeview**](#transaction-logs) | Transaction logs | Notepad++, 64-bit |
-| [**Opcenter Transaction Log**](#transaction-logs) | Transaction logs | VS Code and Cursor |
+| [**Opcenter Transaction Log**](#transaction-logs) | Transaction logs | VS Code and Grok Build (formerly Cursor) |
 | [**Transaction Log Highlighter**](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter) | Colors for transaction logs | Notepad++ |
-| [**Opcenter Metadata Tool**](#business-logic-and-metadata), in preparation | Business logic and metadata | VS Code and Cursor |
+| [**Opcenter Metadata Tool**](#business-logic-and-metadata), in preparation | Business logic and metadata | VS Code and Grok Build |
 
 ## Transaction logs
 
@@ -35,7 +35,7 @@ Both read the same logs and answer the same questions:
 | What was sent to the other system? | **Outbound** lists the messages and where they come from |
 | Which log is the right one? | **Folder** lists all logs of a folder with user, object and first error |
 
-The extension for VS Code and Cursor also colors the log and folds its blocks. For Notepad++, the [Transaction Log Highlighter](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter) does this.
+The extension for VS Code and Grok Build also colors the log and folds its blocks. For Notepad++, the [Transaction Log Highlighter](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter) does this.
 
 ## Business logic and metadata
 
