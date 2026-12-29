@@ -11,6 +11,7 @@ The tools of JnT Digital for people who work with Opcenter Execution, formerly C
 | [**Camstar Treeview**](#transaction-logs) | Transaction logs | Notepad++, 64-bit |
 | [**Opcenter Transaction Log**](#transaction-logs) | Transaction logs | VS Code |
 | [**Transaction Log Highlighter**](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter) | Colors for transaction logs | Notepad++ |
+| [**Business Rule Highlighter**](https://github.com/jnt-digital/Camstar-Opcenter-Business-Rule-Highlighter) | Colors for CLFs | Notepad++ |
 | [**Opcenter Metadata Tool**](#business-logic-and-metadata), in preparation | Business logic and metadata | VS Code |
 
 ## Transaction logs
@@ -116,7 +117,7 @@ The first packages are not here yet. Each one will be in the folder of its tool:
 - Camstar Treeview: [camstar-treeview](https://github.com/jnt-digital/JnTTools/tree/main/camstar-treeview)
 - Opcenter Transaction Log: [opcenter-log](https://github.com/jnt-digital/JnTTools/tree/main/opcenter-log)
 
-The Transaction Log Highlighter has [its own repository](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter), and you can download it now.
+The two highlighters have their own repositories, and you can download them now: [Transaction Log Highlighter](https://github.com/jnt-digital/Camstar-Opcenter-Transaction-Log-Highlighter) and [Business Rule Highlighter](https://github.com/jnt-digital/Camstar-Opcenter-Business-Rule-Highlighter).
 
 ## License
 
@@ -124,7 +125,7 @@ You can use each released tool free of charge for 60 days. After that it needs a
 
 To get one, write to [jan.tichy@jnt-digital.net](mailto:jan.tichy@jnt-digital.net). The terms of the released tools are in the [license overview](https://github.com/jnt-digital/JnTTools/blob/main/LICENSE.md).
 
-The Transaction Log Highlighter is not under these terms. It is free under the GNU General Public License, version 3 or any later version, and needs no license file.
+The two highlighters are not under these terms. They are free under the GNU General Public License, version 3 or any later version, and need no license file.
 
 ## Questions and problems
 
