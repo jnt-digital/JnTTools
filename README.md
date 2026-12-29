@@ -1,10 +1,20 @@
 # JnTTools
 
 <p>
-  <img src="assets/banner.png" alt="JnT Digital. Tools for Opcenter transaction logs, for Notepad++, VS Code and Cursor." width="100%">
+  <img src="assets/banner.png" alt="JnT Digital. Tools for Opcenter Execution, for Notepad++, VS Code and Cursor." width="100%">
 </p>
 
-A transaction log of Camstar or Opcenter Execution records what a transaction did, line by line. These tools show it as a tree, so you see what ran, in which order, and where it stopped.
+The tools of JnT Digital for people who work with Opcenter Execution, formerly Camstar. They run in the editor that you already use.
+
+| Tool | Helps with | Works in |
+|---|---|---|
+| [**Camstar Treeview**](#transaction-logs) | Transaction logs | Notepad++, 64-bit |
+| [**Opcenter Transaction Log**](#transaction-logs) | Transaction logs | VS Code and Cursor |
+| [**Opcenter Metadata Tool**](#business-logic-and-metadata), in preparation | Business logic and metadata | VS Code and Cursor |
+
+## Transaction logs
+
+A transaction log records what a transaction did, line by line. **Camstar Treeview** and **Opcenter Transaction Log** show it as a tree, so you see what ran, in which order, and where it stopped.
 
 <p>
   <picture>
@@ -12,13 +22,6 @@ A transaction log of Camstar or Opcenter Execution records what a transaction di
     <img src="assets/log-to-tree-light.png" alt="Left, six lines of a log with the depths 1 to 3 and an exception. Right, the same lines as a tree with the exception at the end of its branch." width="100%">
   </picture>
 </p>
-
-## The tools
-
-| Tool | Works in | Folder |
-|---|---|---|
-| **Camstar Treeview** | Notepad++, 64-bit | [camstar-treeview](https://github.com/jnt-digital/JnTTools/tree/main/camstar-treeview) |
-| **Opcenter Transaction Log** | VS Code and Cursor | [opcenter-log](https://github.com/jnt-digital/JnTTools/tree/main/opcenter-log) |
 
 Both read the same logs and answer the same questions:
 
@@ -33,15 +36,22 @@ Both read the same logs and answer the same questions:
 
 The extension for VS Code and Cursor also colors the log and folds its blocks.
 
+## Business logic and metadata
+
+**Opcenter Metadata Tool** is in preparation. It helps you read, write and check CLFs, the business logic of Opcenter Execution. It finds errors while you type, opens the method or query that a CLF calls, and shows what a change touches.
+
 ## Download
 
-The first packages are not here yet. Each one will be in the folder of its tool.
+The first packages are not here yet. Each one will be in the folder of its tool:
+
+- Camstar Treeview: [camstar-treeview](https://github.com/jnt-digital/JnTTools/tree/main/camstar-treeview)
+- Opcenter Transaction Log: [opcenter-log](https://github.com/jnt-digital/JnTTools/tree/main/opcenter-log)
 
 ## License
 
-You can use each tool free of charge for 60 days. After that it needs a license file from JNT Digital. The file is free of charge for customers of its services.
+You can use each released tool free of charge for 60 days. After that it needs a license file from JNT Digital. The file is free of charge for customers of its services.
 
-To get one, write to [jan.tichy@jnt-digital.net](mailto:jan.tichy@jnt-digital.net). The full terms are in the [license overview](https://github.com/jnt-digital/JnTTools/blob/main/LICENSE.md).
+To get one, write to [jan.tichy@jnt-digital.net](mailto:jan.tichy@jnt-digital.net). The terms of the released tools are in the [license overview](https://github.com/jnt-digital/JnTTools/blob/main/LICENSE.md).
 
 ## Questions and problems
 
