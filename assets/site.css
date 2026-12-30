@@ -74,14 +74,21 @@ footer a{color:var(--sky)}
 .first{padding:44px 0}
 .hero b{color:#fff}
 .hero>.value{color:#fff;font-weight:600;font-size:21px}
+.todo+.gain{margin-top:36px}
 .gain ul{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .gain li{margin:0;padding-top:14px;border-top:3px solid var(--deep)}
+.gain .todo,.gain+.state{margin-top:32px}
 .state{border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:2px;padding:20px 24px;margin-top:16px;max-width:920px}
 .state h2{font-size:20px}
 .state p{margin-top:6px}
 .shot+.cap{font-size:14px;line-height:1.5}
 .cap+.shot,.shot+.shot{margin-top:18px}
 .two h3+ul{margin-top:10px}
+/* only in the draft */
+.draftbar{background:var(--ink);color:#fff;font-size:14px;padding:8px 24px;text-align:center}
+.todo{border:2px dashed var(--deep);background:var(--tint);color:var(--grey);font-size:15px;line-height:1.45;padding:18px;border-radius:2px;margin-top:10px}
+td>.todo:first-child,.feature .todo{margin-top:0;min-height:120px}
+.todo b{color:var(--deep);display:block}
 @media(max-width:860px){
 section{padding:48px 0}
 .feature,.two{grid-template-columns:1fr;gap:20px}
